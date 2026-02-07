@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>代理软件选择指南</title>
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        // 防止无样式内容闪烁
+        document.documentElement.style.display = 'none';
+        document.addEventListener("DOMContentLoaded", function() {
+            document.documentElement.style.display = 'block';
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <main>
+            <div id="step-container">
+                <!-- 步骤内容将通过JavaScript动态加载 -->
+            </div>
+            
+            <div class="navigation">
+                <button id="next-btn" class="nav-btn" onclick="nextStep()" style="display: none;">
+                    下一步 →
+                </button>
+            </div>
+        </main>
+
+        <footer>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
